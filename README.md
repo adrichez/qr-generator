@@ -142,13 +142,13 @@ pip install -r requirements.txt
 1. **Crear un entorno Conda:**
 
 ```bash
-conda create -n gif-generator python=3.12
+conda create -n qr-generator python=3.12
 ```
 
 2. **Activar el entorno:**
 
 ```bash
-conda activate gif-generator
+conda activate qr-generator
 ```
 
 3. **Instalar dependencias:**
