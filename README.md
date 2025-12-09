@@ -96,19 +96,59 @@ Todos los demás módulos (`os`, `input`, `pathlib`) están incluidos en la bibl
 
 ## 💻 Instalación
 
+Puedes instalar y ejecutar el proyecto usando **entorno virtual de Python** o **Conda**. Ambas opciones son válidas; elige la que prefieras.
+
+
+
+
+### 🔹 Opción 1: Instalación con entorno virtual de Python (recomendada)
+
 1. **Clonar el repositorio:**
 
 ```bash
-git clone https://github.com/tu-usuario/qr-generator.git
-cd qr-generator
+git clone https://github.com/tu-usuario/gif-generator.git
+cd gif-generator
 ```
 
-2. **Crear un entorno virtual (recomendado):**
+2. **Crear un entorno virtual:**
 
 ```bash
 python3 -m venv venv
-source venv/bin/activate   # macOS/Linux
-venv\Scripts\activate      # Windows
+```
+
+3. **Activar el entorno virtual:**
+
+```bash
+# macOS / Linux
+source venv/bin/activate
+
+# Windows
+venv\Scripts\activate
+```
+
+4. **Instalar dependencias:**
+
+```bash
+pip install -r requirements.txt
+```
+
+> ⚠️ Actualmente, `requirements.txt` solo especifica la versión de Python, ya que el proyecto utiliza únicamente librerías estándar.
+
+
+
+
+### 🔹 Opción 2: Instalación usando Conda
+
+1. **Crear un entorno Conda:**
+
+```bash
+conda create -n gif-generator python=3.12
+```
+
+2. **Activar el entorno:**
+
+```bash
+conda activate gif-generator
 ```
 
 3. **Instalar dependencias:**
@@ -116,6 +156,8 @@ venv\Scripts\activate      # Windows
 ```bash
 pip install -r requirements.txt
 ```
+
+> Con cualquiera de las dos opciones, ya se podrá ejecutar el script principal.
 
 
 
